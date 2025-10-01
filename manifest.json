@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Eira addon",
+    "description": "Early Access",
+    "uuid": "12345678-aaaa-bbbb-cccc-1234567890ab",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 101] 
+  },
+  "modules": [
+    {
+      "type": "script",
+      "uuid": "778b035e-1f34-4e22-8931-0465666f8c11",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js",
+      "language": "javascript"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.2.0-beta"  
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.1.0-beta"
+    }
+  ]
+}
